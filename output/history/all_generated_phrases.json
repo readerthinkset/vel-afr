@@ -27488,7 +27488,28 @@
       "transliteration": "Bel ’n ambulanS, ek voel flou.",
       "category": "Emergency",
       "generated_at": "2026-11-28T11:24:13.021029"
+    },
+    {
+      "english": "Good coffee, and my day feels easier.",
+      "afrikaans": "Goeie koffie, en my dag voel makliker.",
+      "transliteration": "GOH-ya KOH-fee, en my DAG voel MAAK-lee-ker.",
+      "category": "Joy",
+      "generated_at": "2026-11-28T18:01:18.967499"
+    },
+    {
+      "english": "I hear birds singing, and smile.",
+      "afrikaans": "Ek hoor voëls sing, en glimlag.",
+      "transliteration": "Ek hoor VOE-els sing, en glim-LAG.",
+      "category": "Joy",
+      "generated_at": "2026-11-28T18:01:18.967511"
+    },
+    {
+      "english": "Unexpected kindness, and my heart warms.",
+      "afrikaans": "Onverwachte vriendelikheid, en my hart warm op.",
+      "transliteration": "On-VER-wag-te vrien-delik-heid, en my hart VARM op.",
+      "category": "Joy",
+      "generated_at": "2026-11-28T18:01:18.967513"
     }
   ],
-  "last_updated": "2026-11-28T11:24:13.021031"
+  "last_updated": "2026-11-28T18:01:18.967515"
 }
