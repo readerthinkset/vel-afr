@@ -27614,7 +27614,28 @@
       "transliteration": "My bors voel styf, maar ek is oukei",
       "category": "Feelings",
       "generated_at": "2026-11-30T12:58:31.981493"
+    },
+    {
+      "english": "A lion roars, just before sunrise.",
+      "afrikaans": "’n Leeu brul, net voor sonopkoms.",
+      "transliteration": "Un leeu brul, nEt voor son-op-koms",
+      "category": "Animals",
+      "generated_at": "2026-11-30T23:12:36.099103"
+    },
+    {
+      "english": "A monkey swings by, laughing loudly.",
+      "afrikaans": "’n Aap swaai verby, en lag hardop.",
+      "transliteration": "Un aap swaai verby, en lag haRD-òp",
+      "category": "Animals",
+      "generated_at": "2026-11-30T23:12:36.099121"
+    },
+    {
+      "english": "The camel chews slowly, under shade.",
+      "afrikaans": "Die kameel kou stadig, in die skadu.",
+      "transliteration": "Die ka-meel kou stadig, in die sku-du",
+      "category": "Animals",
+      "generated_at": "2026-11-30T23:12:36.099122"
     }
   ],
-  "last_updated": "2026-11-30T12:58:31.981496"
+  "last_updated": "2026-11-30T23:12:36.099124"
 }
