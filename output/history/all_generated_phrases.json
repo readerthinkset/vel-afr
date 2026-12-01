@@ -27656,7 +27656,28 @@
       "transliteration": "Ontspan jou bors, verlig die spanning.",
       "category": "Inner Peace",
       "generated_at": "2026-12-01T10:23:35.862878"
+    },
+    {
+      "english": "Could you recommend a good restaurant?",
+      "afrikaans": "Kan jy ’n goeie restaurant aanbeveel?",
+      "transliteration": "Kan jy ’n goeie restaurant aanbeveel?",
+      "category": "Travel",
+      "generated_at": "2026-12-01T20:40:07.428454"
+    },
+    {
+      "english": "Where should I go for tickets?",
+      "afrikaans": "Waarheen moet ek vir kaartjies gaan?",
+      "transliteration": "Waarheen moet ek vir kaartjies gaan?",
+      "category": "Travel",
+      "generated_at": "2026-12-01T20:40:07.428487"
+    },
+    {
+      "english": "Is there Wi-Fi in this café?",
+      "afrikaans": "Is daar WiFi in hierdie koffiewinkel?",
+      "transliteration": "Is daar WiFi in hierdie koffiewinkel?",
+      "category": "Travel",
+      "generated_at": "2026-12-01T20:40:07.428489"
     }
   ],
-  "last_updated": "2026-12-01T10:23:35.862880"
+  "last_updated": "2026-12-01T20:40:07.428491"
 }
