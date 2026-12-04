@@ -27824,7 +27824,28 @@
       "transliteration": "Is die sop warm, of sag",
       "category": "Restaurant",
       "generated_at": "2026-12-04T10:55:56.440036"
+    },
+    {
+      "english": "That wall is a calming sage green.",
+      "afrikaans": "Daardie muur is 'n kalmerende saliegroen.",
+      "transliteration": "Daa-ardie muur is 'n kaal-mer-en-de saal-ee-groen.",
+      "category": "Colors",
+      "generated_at": "2026-12-04T18:51:01.840910"
+    },
+    {
+      "english": "Her sweater is a deep, cozy maroon.",
+      "afrikaans": "Haar trui is diep, knus maroen.",
+      "transliteration": "Haar trui is diep, knus ma-roen.",
+      "category": "Colors",
+      "generated_at": "2026-12-04T18:51:01.840922"
+    },
+    {
+      "english": "The curtains look soft, warm beige.",
+      "afrikaans": "Die gordyne lyk sag, warm beige.",
+      "transliteration": "Die gordy-ne lyk sag, warm bah-jeh.",
+      "category": "Colors",
+      "generated_at": "2026-12-04T18:51:01.840924"
     }
   ],
-  "last_updated": "2026-12-04T10:55:56.440038"
+  "last_updated": "2026-12-04T18:51:01.840926"
 }
