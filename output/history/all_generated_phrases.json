@@ -27782,7 +27782,28 @@
       "transliteration": "Betaal jou rekeninge, voor hulle ophoop.",
       "category": "Finance",
       "generated_at": "2026-12-03T21:20:18.693703"
+    },
+    {
+      "english": "Let’s do it now, please.",
+      "afrikaans": "Laat ons dit nou doen, asseblief.",
+      "transliteration": "Laat ons dit nou doen, asseblief.",
+      "category": "Time",
+      "generated_at": "2026-12-04T03:56:13.155972"
+    },
+    {
+      "english": "Hold on, it won’t take long.",
+      "afrikaans": "Hou net vas, dit sal nie lank neem.",
+      "transliteration": "Hou net vas, dit sal nie lank neem.",
+      "category": "Time",
+      "generated_at": "2026-12-04T03:56:13.155986"
+    },
+    {
+      "english": "In a moment, I’ll explain everything.",
+      "afrikaans": "Netnou sal ek alles verduidelik.",
+      "transliteration": "Netnou sal ek alles verduidelik.",
+      "category": "Time",
+      "generated_at": "2026-12-04T03:56:13.155987"
     }
   ],
-  "last_updated": "2026-12-03T21:20:18.693705"
+  "last_updated": "2026-12-04T03:56:13.155989"
 }
