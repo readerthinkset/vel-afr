@@ -27803,7 +27803,28 @@
       "transliteration": "Netnou sal ek alles verduidelik.",
       "category": "Time",
       "generated_at": "2026-12-04T03:56:13.155987"
+    },
+    {
+      "english": "Could we start with something light?",
+      "afrikaans": "Kan ons begin met iets ligs?",
+      "transliteration": "Kan ons begin met iets ligs",
+      "category": "Restaurant",
+      "generated_at": "2026-12-04T10:55:56.440022"
+    },
+    {
+      "english": "Please bring the bread to our table.",
+      "afrikaans": "Bring asseblief die brood na ons tafel.",
+      "transliteration": "Bring asseblief die brood na ons tafel",
+      "category": "Restaurant",
+      "generated_at": "2026-12-04T10:55:56.440035"
+    },
+    {
+      "english": "Is the soup hot, or mild?",
+      "afrikaans": "Is die sop warm, of sag?",
+      "transliteration": "Is die sop warm, of sag",
+      "category": "Restaurant",
+      "generated_at": "2026-12-04T10:55:56.440036"
     }
   ],
-  "last_updated": "2026-12-04T03:56:13.155989"
+  "last_updated": "2026-12-04T10:55:56.440038"
 }
