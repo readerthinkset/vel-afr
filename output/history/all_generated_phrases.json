@@ -27845,7 +27845,28 @@
       "transliteration": "Die gordy-ne lyk sag, warm bah-jeh.",
       "category": "Colors",
       "generated_at": "2026-12-04T18:51:01.840924"
+    },
+    {
+      "english": "You’re almost there, keep going!",
+      "afrikaans": "Jy is amper daar, hou net aan!",
+      "transliteration": "Yə iss amper daar, hou net aan!",
+      "category": "Success",
+      "generated_at": "2026-12-05T03:19:05.522892"
+    },
+    {
+      "english": "That sounded right, say it again.",
+      "afrikaans": "Dit klink reg, sê dit weer.",
+      "transliteration": "Dit klink reg, sê dit weer",
+      "category": "Success",
+      "generated_at": "2026-12-05T03:19:05.522903"
+    },
+    {
+      "english": "Take a breath, then start the sentence.",
+      "afrikaans": "Neem asem, dan begin die sin.",
+      "transliteration": "Neem asem, dan begin die sin",
+      "category": "Success",
+      "generated_at": "2026-12-05T03:19:05.522905"
     }
   ],
-  "last_updated": "2026-12-04T18:51:01.840926"
+  "last_updated": "2026-12-05T03:19:05.522907"
 }
