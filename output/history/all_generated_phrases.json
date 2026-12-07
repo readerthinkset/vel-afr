@@ -28013,7 +28013,28 @@
       "transliteration": "Kom ons gryp nou vir warm skyfies",
       "category": "Food",
       "generated_at": "2026-12-07T12:44:01.340780"
+    },
+    {
+      "english": "Go straight, then stop at the gate.",
+      "afrikaans": "Gaan reguit, dan stop by die hek.",
+      "transliteration": "Gaan reguit, dan stop by die hek",
+      "category": "Directions",
+      "generated_at": "2026-12-07T23:41:25.364877"
+    },
+    {
+      "english": "Walk forward, and keep left.",
+      "afrikaans": "Loop vorentoe, en hou links.",
+      "transliteration": "Loop vorentoe, en hou links",
+      "category": "Directions",
+      "generated_at": "2026-12-07T23:41:25.364891"
+    },
+    {
+      "english": "Take the first road to the right.",
+      "afrikaans": "Neem die eerste pad regs.",
+      "transliteration": "Neem die eerste pad regs",
+      "category": "Directions",
+      "generated_at": "2026-12-07T23:41:25.364892"
     }
   ],
-  "last_updated": "2026-12-07T12:44:01.340782"
+  "last_updated": "2026-12-07T23:41:25.364894"
 }
