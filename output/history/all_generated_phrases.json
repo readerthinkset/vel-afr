@@ -28034,7 +28034,28 @@
       "transliteration": "Neem die eerste pad regs",
       "category": "Directions",
       "generated_at": "2026-12-07T23:41:25.364892"
+    },
+    {
+      "english": "How are you feeling today?",
+      "afrikaans": "Hoe voel jy vandag?",
+      "transliteration": "Hoe voel jy vandag?",
+      "category": "Common Expressions",
+      "generated_at": "2026-12-08T07:25:34.846842"
+    },
+    {
+      "english": "I’m busy, can we talk later?",
+      "afrikaans": "Ek is besig, kan ons later praat?",
+      "transliteration": "Ek is besig, kan ons later praat?",
+      "category": "Common Expressions",
+      "generated_at": "2026-12-08T07:25:34.846857"
+    },
+    {
+      "english": "Please repeat that, I missed it.",
+      "afrikaans": "Herhaal dit asseblief, ek het dit gemis.",
+      "transliteration": "Herhaal dit asseblief, ek het dit gemis.",
+      "category": "Common Expressions",
+      "generated_at": "2026-12-08T07:25:34.846859"
     }
   ],
-  "last_updated": "2026-12-07T23:41:25.364894"
+  "last_updated": "2026-12-08T07:25:34.846861"
 }
