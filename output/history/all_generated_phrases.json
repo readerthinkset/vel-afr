@@ -28097,7 +28097,28 @@
       "transliteration": "Vertraag jou gedagtes, voel jou voete.",
       "category": "Balance",
       "generated_at": "2026-12-08T21:50:50.267936"
+    },
+    {
+      "english": "Hello, it’s great to meet you.",
+      "afrikaans": "Hallo, dis lekker om jou te ontmoet.",
+      "transliteration": "Hallo, dis lekker om jou te ontmoet.",
+      "category": "Greetings",
+      "generated_at": "2026-12-09T06:47:36.523807"
+    },
+    {
+      "english": "Hi! Welcome, glad you could come.",
+      "afrikaans": "Haai, welkom, ek is bly jy kon kom.",
+      "transliteration": "Hai, welkom, ek is bly jy kon kom.",
+      "category": "Greetings",
+      "generated_at": "2026-12-09T06:47:36.523824"
+    },
+    {
+      "english": "Good morning, welcome to our home.",
+      "afrikaans": "Goeie môre, welkom by ons huis.",
+      "transliteration": "Goeie more, welkom by ons huis.",
+      "category": "Greetings",
+      "generated_at": "2026-12-09T06:47:36.523825"
     }
   ],
-  "last_updated": "2026-12-08T21:50:50.267937"
+  "last_updated": "2026-12-09T06:47:36.523827"
 }
