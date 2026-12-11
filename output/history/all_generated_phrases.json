@@ -28202,7 +28202,28 @@
       "transliteration": "Bly kalm, en sê dit duidelik.",
       "category": "Perseverance",
       "generated_at": "2026-12-10T18:04:32.167820"
+    },
+    {
+      "english": "Hi there, how are you?",
+      "afrikaans": "Haai, hoe gaan dit?",
+      "transliteration": "Haa-i, hoe gaan dit?",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-11T03:08:26.781128"
+    },
+    {
+      "english": "Please, say that again for me.",
+      "afrikaans": "Asseblief, sê dit weer vir my.",
+      "transliteration": "As-se-blief, sê dit weer vir my.",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-11T03:08:26.781140"
+    },
+    {
+      "english": "I’m not sure, can you explain?",
+      "afrikaans": "Ek is nie seker nie, kan jy verduidelik?",
+      "transliteration": "Ek is nie seker nie, kan jy ver-dui-de-lik?",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-11T03:08:26.781142"
     }
   ],
-  "last_updated": "2026-12-10T18:04:32.167822"
+  "last_updated": "2026-12-11T03:08:26.781144"
 }
