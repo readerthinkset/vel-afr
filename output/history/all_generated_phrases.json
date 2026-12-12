@@ -28265,7 +28265,28 @@
       "transliteration": "Kom ons LEER een WOORD op ’n slag",
       "category": "Education",
       "generated_at": "2026-12-11T19:01:47.188594"
+    },
+    {
+      "english": "A lazy lion lounges in the shade.",
+      "afrikaans": "‘n Luierige leeu lê in die skadu.",
+      "transliteration": "Uhn LOO-ee-uh-ree-guh LAY-oo lê een dee SHAH-doo",
+      "category": "Animals",
+      "generated_at": "2026-12-12T03:06:33.175005"
+    },
+    {
+      "english": "The bold rooster crows before sunrise.",
+      "afrikaans": "Die dapper haan kraai voor sonsopkoms.",
+      "transliteration": "Dee DAP-per HAHN krai voor SUNS-OP-koms",
+      "category": "Animals",
+      "generated_at": "2026-12-12T03:06:33.175016"
+    },
+    {
+      "english": "A gentle dog follows me quietly.",
+      "afrikaans": "‘n Liewe hond volg my stilweg.",
+      "transliteration": "Uhn LEE-efuhnd volg mee stilte-weg",
+      "category": "Animals",
+      "generated_at": "2026-12-12T03:06:33.175018"
     }
   ],
-  "last_updated": "2026-12-11T19:01:47.188596"
+  "last_updated": "2026-12-12T03:06:33.175020"
 }
