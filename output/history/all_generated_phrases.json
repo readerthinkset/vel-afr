@@ -28412,7 +28412,28 @@
       "transliteration": "Waar kan ek dit pas?",
       "category": "Shopping",
       "generated_at": "2026-12-14T01:39:29.520641"
+    },
+    {
+      "english": "We’ll start the day with coffee.",
+      "afrikaans": "Ons begin die dag met koffie.",
+      "transliteration": "Ons BEGIN die DAG met KOF-ee",
+      "category": "Holidays",
+      "generated_at": "2026-12-14T09:50:50.891856"
+    },
+    {
+      "english": "Let’s walk slowly, enjoy the view.",
+      "afrikaans": "Kom ons stap stadig, geniet die uitsig.",
+      "transliteration": "Kom ons STAP stadig, GENiet die UIT-sig",
+      "category": "Holidays",
+      "generated_at": "2026-12-14T09:50:50.891869"
+    },
+    {
+      "english": "Take your time, the beach is ours.",
+      "afrikaans": "Neem jou tyd, die strand is ons s’n.",
+      "transliteration": "NEEM jou TYD, die STRAND is ons s’n",
+      "category": "Holidays",
+      "generated_at": "2026-12-14T09:50:50.891871"
     }
   ],
-  "last_updated": "2026-12-14T01:39:29.520643"
+  "last_updated": "2026-12-14T09:50:50.891872"
 }
