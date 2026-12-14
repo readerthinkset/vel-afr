@@ -28391,7 +28391,28 @@
       "transliteration": "Dit is volgende, na die oproep",
       "category": "Time",
       "generated_at": "2026-12-13T17:03:23.527380"
+    },
+    {
+      "english": "How much is it, in total?",
+      "afrikaans": "Hoeveel kos dit alles saam?",
+      "transliteration": "Hoeveel kos dit alles saam?",
+      "category": "Shopping",
+      "generated_at": "2026-12-14T01:39:29.520625"
+    },
+    {
+      "english": "Do you accept cash or card?",
+      "afrikaans": "Aanvaar julle kontant of kaart?",
+      "transliteration": "Aanvaar julle kontant of kaart?",
+      "category": "Shopping",
+      "generated_at": "2026-12-14T01:39:29.520639"
+    },
+    {
+      "english": "Where can I try it on?",
+      "afrikaans": "Waar kan ek dit pas?",
+      "transliteration": "Waar kan ek dit pas?",
+      "category": "Shopping",
+      "generated_at": "2026-12-14T01:39:29.520641"
     }
   ],
-  "last_updated": "2026-12-13T17:03:23.527381"
+  "last_updated": "2026-12-14T01:39:29.520643"
 }
