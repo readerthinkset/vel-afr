@@ -28538,7 +28538,28 @@
       "transliteration": "Ons pas, op die beste maniere",
       "category": "Relationships",
       "generated_at": "2026-12-16T04:41:56.101064"
+    },
+    {
+      "english": "It’s getting breezy, all of a sudden.",
+      "afrikaans": "Dit raak skielik waaieryrig.",
+      "transliteration": "Dit raak skielik waa-iery-rig.",
+      "category": "Weather",
+      "generated_at": "2026-12-16T09:42:54.646723"
+    },
+    {
+      "english": "The sun’s out again, finally.",
+      "afrikaans": "Die son is weer uit, uiteindelik.",
+      "transliteration": "Die son is weer uit, uiteindelik.",
+      "category": "Weather",
+      "generated_at": "2026-12-16T09:42:54.646739"
+    },
+    {
+      "english": "Thunder sounds close, hear that?",
+      "afrikaans": "Blitsdonder klink naby, hoor jy?",
+      "transliteration": "Blitsdonder klink naby, hoor jy?",
+      "category": "Weather",
+      "generated_at": "2026-12-16T09:42:54.646741"
     }
   ],
-  "last_updated": "2026-12-16T04:41:56.101065"
+  "last_updated": "2026-12-16T09:42:54.646743"
 }
