@@ -28559,7 +28559,28 @@
       "transliteration": "Blitsdonder klink naby, hoor jy?",
       "category": "Weather",
       "generated_at": "2026-12-16T09:42:54.646741"
+    },
+    {
+      "english": "You’re allowed to rest, it’s okay.",
+      "afrikaans": "Jy mag rus, dis reg.",
+      "transliteration": "Ya mag rus, dis reg",
+      "category": "Positive Life",
+      "generated_at": "2026-12-16T13:59:56.294795"
+    },
+    {
+      "english": "Say thank you, it changes everything.",
+      "afrikaans": "Sê dankie, dit verander alles.",
+      "transliteration": "Sei dankie, dit verander alles",
+      "category": "Positive Life",
+      "generated_at": "2026-12-16T13:59:56.294810"
+    },
+    {
+      "english": "Let your shoulders drop, breathe slowly.",
+      "afrikaans": "Laat jou skouers sak, asem stadig.",
+      "transliteration": "Laat jou skouers sak, asem stadig",
+      "category": "Positive Life",
+      "generated_at": "2026-12-16T13:59:56.294812"
     }
   ],
-  "last_updated": "2026-12-16T09:42:54.646743"
+  "last_updated": "2026-12-16T13:59:56.294814"
 }
