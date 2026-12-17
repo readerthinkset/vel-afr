@@ -28622,7 +28622,28 @@
       "transliteration": "Drie minute later, ons vertrek.",
       "category": "Numbers",
       "generated_at": "2026-12-17T02:02:53.002637"
+    },
+    {
+      "english": "I love that butter-yellow kitchen wall.",
+      "afrikaans": "Ek hou van daardie bottergeel kombuismuur.",
+      "transliteration": "Ek hou van daardie botter-geel kombuis-muur",
+      "category": "Colors",
+      "generated_at": "2026-12-17T09:18:16.738304"
+    },
+    {
+      "english": "Your shirt looks bright, sunflower yellow.",
+      "afrikaans": "Jou hemp lyk helder, sonneblomgeel.",
+      "transliteration": "Jou hemp lyk helder, son-ne-blom-geel",
+      "category": "Colors",
+      "generated_at": "2026-12-17T09:18:16.738316"
+    },
+    {
+      "english": "The sky is pale blue tonight.",
+      "afrikaans": "Die lug is bleekblou vanaand.",
+      "transliteration": "Die lug is bleek-blou vanaand",
+      "category": "Colors",
+      "generated_at": "2026-12-17T09:18:16.738318"
     }
   ],
-  "last_updated": "2026-12-17T02:02:53.002639"
+  "last_updated": "2026-12-17T09:18:16.738319"
 }
