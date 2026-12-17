@@ -28601,7 +28601,28 @@
       "transliteration": "Jy kan dit DOEN, en jy WEET.",
       "category": "Happiness",
       "generated_at": "2026-12-16T19:50:38.599585"
+    },
+    {
+      "english": "I need one more seat, please.",
+      "afrikaans": "Ek het nog een stoel nodig, asseblief.",
+      "transliteration": "Ek het nog een stoel nodig, asseblief.",
+      "category": "Numbers",
+      "generated_at": "2026-12-17T02:02:53.002624"
+    },
+    {
+      "english": "Take two steps back, slowly now.",
+      "afrikaans": "Neem twee treë terug, stadig nou.",
+      "transliteration": "Neem twee treë terug, stadig nou.",
+      "category": "Numbers",
+      "generated_at": "2026-12-17T02:02:53.002635"
+    },
+    {
+      "english": "Three minutes later, we’ll leave.",
+      "afrikaans": "Drie minute later, ons vertrek.",
+      "transliteration": "Drie minute later, ons vertrek.",
+      "category": "Numbers",
+      "generated_at": "2026-12-17T02:02:53.002637"
     }
   ],
-  "last_updated": "2026-12-16T19:50:38.599586"
+  "last_updated": "2026-12-17T02:02:53.002639"
 }
