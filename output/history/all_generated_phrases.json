@@ -28643,7 +28643,28 @@
       "transliteration": "Die lug is bleek-blou vanaand",
       "category": "Colors",
       "generated_at": "2026-12-17T09:18:16.738318"
+    },
+    {
+      "english": "It sounds right, trust yourself.",
+      "afrikaans": "Dit klink reg, vertrou jouself.",
+      "transliteration": "Dit klink reg, vertrou jouself",
+      "category": "Confidence",
+      "generated_at": "2026-12-17T16:23:18.803021"
+    },
+    {
+      "english": "You’re improving, even if it’s messy.",
+      "afrikaans": "Jy verbeter, selfs al is dit morsig.",
+      "transliteration": "Jy verbeter, selfs al is dit morsig",
+      "category": "Confidence",
+      "generated_at": "2026-12-17T16:23:18.803034"
+    },
+    {
+      "english": "Say it once, then repeat.",
+      "afrikaans": "Sê dit een keer, dan weer.",
+      "transliteration": "Sê dit een keer, dan weer",
+      "category": "Confidence",
+      "generated_at": "2026-12-17T16:23:18.803035"
     }
   ],
-  "last_updated": "2026-12-17T09:18:16.738319"
+  "last_updated": "2026-12-17T16:23:18.803037"
 }
