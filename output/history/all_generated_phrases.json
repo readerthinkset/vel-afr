@@ -28727,7 +28727,28 @@
       "transliteration": "Verligting tref my, soos 'n swaar gewig.",
       "category": "Feelings",
       "generated_at": "2026-12-18T16:07:27.525799"
+    },
+    {
+      "english": "Hello, good to see you today.",
+      "afrikaans": "Hallo, dis lekker om jou vandag te sien.",
+      "transliteration": "Hah-low, dis lek-ker om yoh vandag te sen.",
+      "category": "Greetings",
+      "generated_at": "2026-12-19T01:01:17.683943"
+    },
+    {
+      "english": "Hi there, welcome—glad you’re here.",
+      "afrikaans": "Haai, welkom, ek is bly jy is hier.",
+      "transliteration": "Hai, wel-kom, ek is bly jy is hier.",
+      "category": "Greetings",
+      "generated_at": "2026-12-19T01:01:17.683954"
+    },
+    {
+      "english": "Good afternoon, welcome to the shop.",
+      "afrikaans": "Goeie middag, welkom by die winkel.",
+      "transliteration": "Gooi-eh mid-dag, wel-kom bai die vin-kel.",
+      "category": "Greetings",
+      "generated_at": "2026-12-19T01:01:17.683956"
     }
   ],
-  "last_updated": "2026-12-18T16:07:27.525800"
+  "last_updated": "2026-12-19T01:01:17.683958"
 }
