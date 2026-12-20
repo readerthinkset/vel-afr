@@ -28832,7 +28832,28 @@
       "transliteration": "Fouts is normaal, hou yor glimlag",
       "category": "Motivation",
       "generated_at": "2026-12-20T09:01:14.623633"
+    },
+    {
+      "english": "Drink water regularly, sip as you go.",
+      "afrikaans": "Drink water gereeld, sluk net nou en dan.",
+      "transliteration": "Drink WA-ter ge-reeeld, sluk net NOU en dan.",
+      "category": "Health",
+      "generated_at": "2026-12-20T15:36:45.796489"
+    },
+    {
+      "english": "Sit up straight, breathe easy for a moment.",
+      "afrikaans": "Sit regop, haal maklik asem vir ’n oomblik.",
+      "transliteration": "Sit reg-OP, haal ge-mak-ki-k asem vir een OHmblik.",
+      "category": "Health",
+      "generated_at": "2026-12-20T15:36:45.796507"
+    },
+    {
+      "english": "Wash your hands well, especially before eating.",
+      "afrikaans": "Was jou hande goed, veral voor jy eet.",
+      "transliteration": "Was jou HAN-de goe(d), ve-ral voor jy EET.",
+      "category": "Health",
+      "generated_at": "2026-12-20T15:36:45.796508"
     }
   ],
-  "last_updated": "2026-12-20T09:01:14.623635"
+  "last_updated": "2026-12-20T15:36:45.796511"
 }
