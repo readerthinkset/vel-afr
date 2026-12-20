@@ -28790,7 +28790,28 @@
       "transliteration": "Ontspan jou kakebeen, laat jou gesig sag word.",
       "category": "Mindfulness",
       "generated_at": "2026-12-19T15:25:24.231121"
+    },
+    {
+      "english": "I’m grateful for your support today.",
+      "afrikaans": "Ek is dankbaar vir jou ondersteuning vandag.",
+      "transliteration": "Ek is dank-BAR vir jou ON-der-STEu-ning VAN-dag.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-20T00:25:33.716954"
+    },
+    {
+      "english": "Thanks for helping me sort it out.",
+      "afrikaans": "Dankie dat jy my help om dit uit te sorteer.",
+      "transliteration": "Dank-ie dat jy my help om dit uit te sor-TEER.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-20T00:25:33.716966"
+    },
+    {
+      "english": "Your help made a real difference.",
+      "afrikaans": "Jou hulp het werklik ’n verskil gemaak.",
+      "transliteration": "Jou hulp het WER-k-lik ’n VER-skil ge-MAAK.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-20T00:25:33.716968"
     }
   ],
-  "last_updated": "2026-12-19T15:25:24.231123"
+  "last_updated": "2026-12-20T00:25:33.716970"
 }
