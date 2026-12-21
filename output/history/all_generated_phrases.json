@@ -28853,7 +28853,28 @@
       "transliteration": "Was jou HAN-de goe(d), ve-ral voor jy EET.",
       "category": "Health",
       "generated_at": "2026-12-20T15:36:45.796508"
+    },
+    {
+      "english": "Call emergency help, now, please.",
+      "afrikaans": "Bel nooddienste nou asseblief.",
+      "transliteration": "Bel nooD-dienste nou asseblief.",
+      "category": "Emergency",
+      "generated_at": "2026-12-21T00:54:31.285066"
+    },
+    {
+      "english": "We need to leave this room, now.",
+      "afrikaans": "Ons moet nou uit hierdie kamer gaan.",
+      "transliteration": "Ons moet nou uit hierdie kamer gaan.",
+      "category": "Emergency",
+      "generated_at": "2026-12-21T00:54:31.285079"
+    },
+    {
+      "english": "I smell smoke, come here quickly.",
+      "afrikaans": "Ek ruik rook, kom gou hierheen.",
+      "transliteration": "Ek ruik rook, kom gou hierheen.",
+      "category": "Emergency",
+      "generated_at": "2026-12-21T00:54:31.285080"
     }
   ],
-  "last_updated": "2026-12-20T15:36:45.796511"
+  "last_updated": "2026-12-21T00:54:31.285082"
 }
