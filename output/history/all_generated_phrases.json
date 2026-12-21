@@ -28874,7 +28874,28 @@
       "transliteration": "Ek ruik rook, kom gou hierheen.",
       "category": "Emergency",
       "generated_at": "2026-12-21T00:54:31.285080"
+    },
+    {
+      "english": "I love you, with all my heart.",
+      "afrikaans": "Ek is lief vir jou, met my hele hart.",
+      "transliteration": "Ek is lief vir jou, met my hele hart.",
+      "category": "Love",
+      "generated_at": "2026-12-21T10:07:46.818647"
+    },
+    {
+      "english": "Stay close, I need you tonight.",
+      "afrikaans": "Bly naby, ek het jou vanavond nodig.",
+      "transliteration": "Bly naby, ek het jou vanavond nodig.",
+      "category": "Love",
+      "generated_at": "2026-12-21T10:07:46.818662"
+    },
+    {
+      "english": "Your smile makes me feel brave.",
+      "afrikaans": "Jou glimlag maak my dapper.",
+      "transliteration": "Jou glimlag maak my dapper.",
+      "category": "Love",
+      "generated_at": "2026-12-21T10:07:46.818664"
     }
   ],
-  "last_updated": "2026-12-21T00:54:31.285082"
+  "last_updated": "2026-12-21T10:07:46.818665"
 }
