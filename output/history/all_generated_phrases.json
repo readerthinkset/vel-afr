@@ -28958,7 +28958,28 @@
       "transliteration": "Ek sit regop, knip, en glimlag",
       "category": "Daily Routine",
       "generated_at": "2026-12-22T09:52:31.614940"
+    },
+    {
+      "english": "Go to the door, please.",
+      "afrikaans": "Gaan na die deur, asseblief.",
+      "transliteration": "Gaan na die deur, asseblief",
+      "category": "Directions",
+      "generated_at": "2026-12-22T17:27:51.365537"
+    },
+    {
+      "english": "Head this way, and hurry a bit.",
+      "afrikaans": "Kom hierdie kant toe, en maak gou.",
+      "transliteration": "Kom hierdie kant toe, en maak gou",
+      "category": "Directions",
+      "generated_at": "2026-12-22T17:27:51.365551"
+    },
+    {
+      "english": "Step back, so I can pass.",
+      "afrikaans": "Trek terug, sodat ek kan verbygaan.",
+      "transliteration": "Trek terug, sodat ek kan verbygaan",
+      "category": "Directions",
+      "generated_at": "2026-12-22T17:27:51.365553"
     }
   ],
-  "last_updated": "2026-12-22T09:52:31.614942"
+  "last_updated": "2026-12-22T17:27:51.365556"
 }
