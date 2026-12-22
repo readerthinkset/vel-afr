@@ -28916,7 +28916,28 @@
       "transliteration": "Goed, dit klink fer MY na-tu-ral-ik",
       "category": "Success",
       "generated_at": "2026-12-21T19:43:31.612251"
+    },
+    {
+      "english": "Can you bring me some toast, please?",
+      "afrikaans": "Kan jy vir my bietjie roosterbrood bring?",
+      "transliteration": "Kan jy vir my bietjie ROOSTERBROOD bring?",
+      "category": "Food",
+      "generated_at": "2026-12-22T03:00:24.517520"
+    },
+    {
+      "english": "These peaches are sweet and juicy.",
+      "afrikaans": "Hierdie perskes is soet en sappig.",
+      "transliteration": "HIER-die PERS-kes is SOET en SAP-pig.",
+      "category": "Food",
+      "generated_at": "2026-12-22T03:00:24.517532"
+    },
+    {
+      "english": "I’ll take a bowl of soup.",
+      "afrikaans": "Ek sal graag ’n bakkie sop hê.",
+      "transliteration": "Ek sal GRAAG ’n BAK-kie SOP hê.",
+      "category": "Food",
+      "generated_at": "2026-12-22T03:00:24.517534"
     }
   ],
-  "last_updated": "2026-12-21T19:43:31.612254"
+  "last_updated": "2026-12-22T03:00:24.517536"
 }
