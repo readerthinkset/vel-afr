@@ -29063,7 +29063,28 @@
       "transliteration": "Say dit op jou manier, dan pas aan.",
       "category": "Inspiration",
       "generated_at": "2026-12-24T02:13:08.463976"
+    },
+    {
+      "english": "Where are the scarves in-store?",
+      "afrikaans": "Waar kry ek die serpe in die winkel?",
+      "transliteration": "Waar kry ek die serpe in die winkel?",
+      "category": "Shopping",
+      "generated_at": "2026-12-24T09:53:05.268297"
+    },
+    {
+      "english": "Can I see it up close?",
+      "afrikaans": "Kan ek dit nader bekyk?",
+      "transliteration": "Kan ek dit nader bekyk?",
+      "category": "Shopping",
+      "generated_at": "2026-12-24T09:53:05.268313"
+    },
+    {
+      "english": "Is this item in stock today?",
+      "afrikaans": "Is hierdie artikel vandag op voorraad?",
+      "transliteration": "Is hierdie artikel vandag op voorraad?",
+      "category": "Shopping",
+      "generated_at": "2026-12-24T09:53:05.268315"
     }
   ],
-  "last_updated": "2026-12-24T02:13:08.463978"
+  "last_updated": "2026-12-24T09:53:05.268317"
 }
