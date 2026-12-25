@@ -29147,7 +29147,28 @@
       "transliteration": "Is diens ingesluit, of ekstra?",
       "category": "Restaurant",
       "generated_at": "2026-12-25T09:55:55.933337"
+    },
+    {
+      "english": "I want to speak with confidence.",
+      "afrikaans": "Ek wil met selfvertroue praat.",
+      "transliteration": "Ek vil met self-vertroue praat",
+      "category": "Purpose",
+      "generated_at": "2026-12-25T17:08:39.910596"
+    },
+    {
+      "english": "I’m ready to listen and learn.",
+      "afrikaans": "Ek is gereed om te luister en leer.",
+      "transliteration": "Ek is ger-eed om te luis- ter en leer",
+      "category": "Purpose",
+      "generated_at": "2026-12-25T17:08:39.910610"
+    },
+    {
+      "english": "Let’s chat, just like locals do.",
+      "afrikaans": "Kom ons gesels, soos plaaslikes.",
+      "transliteration": "Kom ons ge-sels, soos plaas-likes",
+      "category": "Purpose",
+      "generated_at": "2026-12-25T17:08:39.910611"
     }
   ],
-  "last_updated": "2026-12-25T09:55:55.933339"
+  "last_updated": "2026-12-25T17:08:39.910613"
 }
