@@ -29420,7 +29420,28 @@
       "transliteration": "Aandlig verhit die paa-djie",
       "category": "Nature",
       "generated_at": "2026-12-29T17:47:40.643448"
+    },
+    {
+      "english": "I’m grateful for your help today.",
+      "afrikaans": "Ek is dankbaar vir jou hulp vandag.",
+      "transliteration": "Ek is dankbaar vir jou hulp vandag.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-30T02:24:30.585898"
+    },
+    {
+      "english": "You made my day so much better.",
+      "afrikaans": "Jy het my dag soveel beter gemaak.",
+      "transliteration": "Jy het my dag soveel beter gemaak.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-30T02:24:30.585911"
+    },
+    {
+      "english": "Thanks for being there for me.",
+      "afrikaans": "Dankie dat jy vir my daar was.",
+      "transliteration": "Dankie dat jy vir my daar was.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-30T02:24:30.585913"
     }
   ],
-  "last_updated": "2026-12-29T17:47:40.643450"
+  "last_updated": "2026-12-30T02:24:30.585915"
 }
