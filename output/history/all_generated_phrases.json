@@ -29462,7 +29462,28 @@
       "transliteration": "Kyk jou saldo na, voor jy koop.",
       "category": "Finance",
       "generated_at": "2026-12-30T10:22:21.262322"
+    },
+    {
+      "english": "Her blouse is a rich emerald green.",
+      "afrikaans": "Haar bloes is ’n ryk smaraggroen.",
+      "transliteration": "Haar bloes is ’n ryk sma-rag-roen.",
+      "category": "Colors",
+      "generated_at": "2026-12-30T17:31:32.167080"
+    },
+    {
+      "english": "The car looks sharp in metallic silver.",
+      "afrikaans": "Die kar lyk skerp in metaal-silwer.",
+      "transliteration": "Die kar lyk skerp in me-taal-si l ver.",
+      "category": "Colors",
+      "generated_at": "2026-12-30T17:31:32.167095"
+    },
+    {
+      "english": "I painted the door a warm terracotta.",
+      "afrikaans": "Ek het die deur warm terracotta geverf.",
+      "transliteration": "Ek het die deur warm ter-ra-kot-ta ge- verf.",
+      "category": "Colors",
+      "generated_at": "2026-12-30T17:31:32.167096"
     }
   ],
-  "last_updated": "2026-12-30T10:22:21.262324"
+  "last_updated": "2026-12-30T17:31:32.167098"
 }
