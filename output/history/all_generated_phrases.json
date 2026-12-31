@@ -29525,7 +29525,28 @@
       "transliteration": "Slaan regs by die verkeerslig.",
       "category": "Directions",
       "generated_at": "2026-12-31T10:13:45.373524"
+    },
+    {
+      "english": "I want a slice of pizza now.",
+      "afrikaans": "Ek wil nou ’n stuk pizza hê.",
+      "transliteration": "Ek wil nou un stuk pizza hay",
+      "category": "Food",
+      "generated_at": "2026-12-31T17:46:00.440323"
+    },
+    {
+      "english": "That aroma smells amazing, where’s the bread?",
+      "afrikaans": "Daardie geur ruik ongelooflik, waar is die brood?",
+      "transliteration": "Daardie geur ruik ongelooflik, waar is die brood",
+      "category": "Food",
+      "generated_at": "2026-12-31T17:46:00.440340"
+    },
+    {
+      "english": "Could I have a cup of tea, please?",
+      "afrikaans": "Kan ek asseblief ’n koppie tee kry?",
+      "transliteration": "Kan ek asseblief un koppie tee kry",
+      "category": "Food",
+      "generated_at": "2026-12-31T17:46:00.440341"
     }
   ],
-  "last_updated": "2026-12-31T10:13:45.373526"
+  "last_updated": "2026-12-31T17:46:00.440342"
 }
