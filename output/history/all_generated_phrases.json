@@ -29504,7 +29504,28 @@
       "transliteration": "Moenie daardie hysbak gebruik nie, asseblief.",
       "category": "Emergency",
       "generated_at": "2026-12-31T02:08:10.545609"
+    },
+    {
+      "english": "Go straight ahead, then pause.",
+      "afrikaans": "Gaan reguit vorentoe, en stop net nou.",
+      "transliteration": "Gaan reghuit vorentoe, en stop net nou.",
+      "category": "Directions",
+      "generated_at": "2026-12-31T10:13:45.373509"
+    },
+    {
+      "english": "Walk over there, please, slowly.",
+      "afrikaans": "Loop daarheen asseblief, stadig maar seker.",
+      "transliteration": "Loop daarheen asseblief, stadig maar seker.",
+      "category": "Directions",
+      "generated_at": "2026-12-31T10:13:45.373522"
+    },
+    {
+      "english": "Turn right at the traffic light.",
+      "afrikaans": "Slaan regs by die verkeerslig.",
+      "transliteration": "Slaan regs by die verkeerslig.",
+      "category": "Directions",
+      "generated_at": "2026-12-31T10:13:45.373524"
     }
   ],
-  "last_updated": "2026-12-31T02:08:10.545611"
+  "last_updated": "2026-12-31T10:13:45.373526"
 }
