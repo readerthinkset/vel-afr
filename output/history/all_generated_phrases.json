@@ -29483,7 +29483,28 @@
       "transliteration": "Ek het die deur warm ter-ra-kot-ta ge- verf.",
       "category": "Colors",
       "generated_at": "2026-12-30T17:31:32.167096"
+    },
+    {
+      "english": "Stop and back away from the fire.",
+      "afrikaans": "Stop en tree terug van die vuur.",
+      "transliteration": "Stop en tree tre-rug van die vur.",
+      "category": "Emergency",
+      "generated_at": "2026-12-31T02:08:10.545595"
+    },
+    {
+      "english": "Turn off the power, if you can.",
+      "afrikaans": "Skakel die krag af, as jy kan.",
+      "transliteration": "Skakel die krag af, as jy kan.",
+      "category": "Emergency",
+      "generated_at": "2026-12-31T02:08:10.545607"
+    },
+    {
+      "english": "Do not use that elevator, please.",
+      "afrikaans": "Moenie daardie hysbak gebruik nie, asseblief.",
+      "transliteration": "Moenie daardie hysbak gebruik nie, asseblief.",
+      "category": "Emergency",
+      "generated_at": "2026-12-31T02:08:10.545609"
     }
   ],
-  "last_updated": "2026-12-30T17:31:32.167098"
+  "last_updated": "2026-12-31T02:08:10.545611"
 }
