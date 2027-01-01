@@ -29588,7 +29588,28 @@
       "transliteration": "Ver-SKOON my, vaar is die STAH-see?",
       "category": "Basic Phrases",
       "generated_at": "2027-01-01T10:43:32.063372"
+    },
+    {
+      "english": "I feel at home, when you’re near.",
+      "afrikaans": "Ek voel tuis, as jy naby is.",
+      "transliteration": "Ek voel toes, as jy naby is.",
+      "category": "Relationships",
+      "generated_at": "2027-01-01T18:00:13.161701"
+    },
+    {
+      "english": "Your love makes ordinary days special.",
+      "afrikaans": "Jou liefde maak gewone dae besonders.",
+      "transliteration": "Jou liefde maak gewone dae be-son-der.",
+      "category": "Relationships",
+      "generated_at": "2027-01-01T18:00:13.161713"
+    },
+    {
+      "english": "You listen, and it means everything.",
+      "afrikaans": "Jy luister, en dit beteken alles.",
+      "transliteration": "Jy luister, en dit be-ken alles.",
+      "category": "Relationships",
+      "generated_at": "2027-01-01T18:00:13.161714"
     }
   ],
-  "last_updated": "2027-01-01T10:43:32.063374"
+  "last_updated": "2027-01-01T18:00:13.161716"
 }
