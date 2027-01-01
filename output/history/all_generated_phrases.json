@@ -29567,7 +29567,28 @@
       "transliteration": "As jy ap, voel ek veilig",
       "category": "Love",
       "generated_at": "2027-01-01T02:24:40.660157"
+    },
+    {
+      "english": "Hello, how’s it going today?",
+      "afrikaans": "Hallo, hoe gaan dit vandag?",
+      "transliteration": "HAH-low, hoe gahn dit VAN-dahg?",
+      "category": "Basic Phrases",
+      "generated_at": "2027-01-01T10:43:32.063352"
+    },
+    {
+      "english": "I’m thirsty, can I have water?",
+      "afrikaans": "Ek’s dors, kan ek water kry?",
+      "transliteration": "Ekh’s dors, kan ek WAH-ter kry?",
+      "category": "Basic Phrases",
+      "generated_at": "2027-01-01T10:43:32.063369"
+    },
+    {
+      "english": "Excuse me, where is the station?",
+      "afrikaans": "Verskoon my, waar is die stasie?",
+      "transliteration": "Ver-SKOON my, vaar is die STAH-see?",
+      "category": "Basic Phrases",
+      "generated_at": "2027-01-01T10:43:32.063372"
     }
   ],
-  "last_updated": "2027-01-01T02:24:40.660159"
+  "last_updated": "2027-01-01T10:43:32.063374"
 }
