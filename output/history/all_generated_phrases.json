@@ -29630,7 +29630,28 @@
       "transliteration": "Say dit weer, gladder hi-er-die keer.",
       "category": "Success",
       "generated_at": "2027-01-02T02:25:10.533019"
+    },
+    {
+      "english": "The cow munches hay, in the barn.",
+      "afrikaans": "Die koei kou hooi, in die skuur.",
+      "transliteration": "Die KOE-ee kou HOY, in die SKUUR",
+      "category": "Animals",
+      "generated_at": "2027-01-02T09:55:18.169079"
+    },
+    {
+      "english": "A goat trots over the rocks.",
+      "afrikaans": "’n Bok stap vinnig oor die rots-e.",
+      "transliteration": "Uhn bok stap VIN-nig oor die ROT-se",
+      "category": "Animals",
+      "generated_at": "2027-01-02T09:55:18.169094"
+    },
+    {
+      "english": "The sheep settles down, in the grass.",
+      "afrikaans": "Die skaap gaan lê, in die gras.",
+      "transliteration": "Die SKAAP gaan LAY, in die GRAS",
+      "category": "Animals",
+      "generated_at": "2027-01-02T09:55:18.169095"
     }
   ],
-  "last_updated": "2027-01-02T02:25:10.533021"
+  "last_updated": "2027-01-02T09:55:18.169096"
 }
