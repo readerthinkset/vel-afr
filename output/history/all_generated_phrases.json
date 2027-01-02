@@ -29651,7 +29651,28 @@
       "transliteration": "Die SKAAP gaan LAY, in die GRAS",
       "category": "Animals",
       "generated_at": "2027-01-02T09:55:18.169095"
+    },
+    {
+      "english": "Wash your face gently, every day.",
+      "afrikaans": "Was jou gesig sagkens, elke dag.",
+      "transliteration": "Vas jou gesig sagkens, elke dag",
+      "category": "Health",
+      "generated_at": "2027-01-02T16:50:07.589134"
+    },
+    {
+      "english": "Breathe in fresh air, slowly.",
+      "afrikaans": "Asem vars lug in, stadig.",
+      "transliteration": "Asem vars lug in, stadig",
+      "category": "Health",
+      "generated_at": "2027-01-02T16:50:07.589150"
+    },
+    {
+      "english": "Take water with your meal.",
+      "afrikaans": "Drink water saam met jou maaltyd.",
+      "transliteration": "Drink water saam met jou maaltyd",
+      "category": "Health",
+      "generated_at": "2027-01-02T16:50:07.589151"
     }
   ],
-  "last_updated": "2027-01-02T09:55:18.169096"
+  "last_updated": "2027-01-02T16:50:07.589152"
 }
