@@ -29609,7 +29609,28 @@
       "transliteration": "Jy luister, en dit be-ken alles.",
       "category": "Relationships",
       "generated_at": "2027-01-01T18:00:13.161714"
+    },
+    {
+      "english": "You’ve got this, keep going.",
+      "afrikaans": "Jy kan dit doen, hou aan.",
+      "transliteration": "Yeh kan dit doen, hoo aan.",
+      "category": "Success",
+      "generated_at": "2027-01-02T02:25:10.533004"
+    },
+    {
+      "english": "Great, now try it with confidence.",
+      "afrikaans": "Goed, probeer dit nou met selfvertroue.",
+      "transliteration": "Goed, probeer dit nou met selfvertroue.",
+      "category": "Success",
+      "generated_at": "2027-01-02T02:25:10.533016"
+    },
+    {
+      "english": "Say it again, smoother this time.",
+      "afrikaans": "Sê dit weer, gladder hierdie keer.",
+      "transliteration": "Say dit weer, gladder hi-er-die keer.",
+      "category": "Success",
+      "generated_at": "2027-01-02T02:25:10.533019"
     }
   ],
-  "last_updated": "2027-01-01T18:00:13.161716"
+  "last_updated": "2027-01-02T02:25:10.533021"
 }
